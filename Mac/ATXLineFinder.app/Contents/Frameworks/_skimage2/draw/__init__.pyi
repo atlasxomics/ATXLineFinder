@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/draw/__init__.pyi

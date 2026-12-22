@@ -1,0 +1,22 @@
+.DS_Store
+
+# Made again automatically on each computer
+/App/.venv/
+/App/__pycache__/
+/Bin/__pycache__/
+/Build/.buildenv/
+/Build/stage/
+/Build/.req_no_skimage.txt
+
+# Same contents as Windows/ATXLineFinder, and over GitHub's 100 MB limit for one file.
+# On GitHub, attach it to a Release instead.
+/Windows/ATXLineFinder-Windows.zip
+
+# Images and results from your own runs
+/Data/**
+/Results/**
+/Reports/**
+/composites_and_debug/**
+/AtlasBrowserInputs/**
+!/Data/Individual_Color_Channels/
+!.gitkeep

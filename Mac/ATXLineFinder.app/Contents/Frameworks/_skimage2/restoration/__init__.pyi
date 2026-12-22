@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/restoration/__init__.pyi

@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/graph/__init__.pyi

@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/filters/__init__.pyi

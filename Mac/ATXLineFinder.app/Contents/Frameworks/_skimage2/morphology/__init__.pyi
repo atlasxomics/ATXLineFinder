@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/morphology/__init__.pyi

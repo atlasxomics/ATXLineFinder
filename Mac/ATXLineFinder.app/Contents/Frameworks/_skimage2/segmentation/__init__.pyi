@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/segmentation/__init__.pyi

@@ -1,0 +1,16 @@
+[server]
+# Raw TIFs are ~300 MB; Streamlit's default upload limit is 200 MB.
+maxUploadSize = 2000
+maxMessageSize = 2000
+# headless: the launcher opens the browser itself (also skips Streamlit's first-run email prompt)
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1f6feb"
+
+[client]
+toolbarMode = "minimal"

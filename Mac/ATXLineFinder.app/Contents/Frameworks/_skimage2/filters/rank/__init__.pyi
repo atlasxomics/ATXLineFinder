@@ -1,0 +1,1 @@
+../../../../Resources/_skimage2/filters/rank/__init__.pyi

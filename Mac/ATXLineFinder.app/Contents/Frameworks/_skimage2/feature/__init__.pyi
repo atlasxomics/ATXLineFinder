@@ -1,0 +1,1 @@
+../../../Resources/_skimage2/feature/__init__.pyi
